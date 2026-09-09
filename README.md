@@ -12,9 +12,9 @@ Battery Equivalent Circuit Models (ECMs) are widely used in Battery Management S
 This project implements a **1-RC battery ECM** using:
 
 * Open-Circuit Voltage (OCV) – SOC relationship
-* Ohmic resistance \(R_0\)
-* Polarization resistance \(R_1\)
-* Polarization capacitance \(C_1\)
+* Ohmic resistance \(R0\)
+* Polarization resistance \(R1\)
+* Polarization capacitance \(C1\)
 * Coulomb counting for SOC estimation
 * MATLAB numerical implementation
 * Simulink block-level implementation
@@ -30,9 +30,7 @@ The model consists of an OCV source, an ohmic resistance, and one RC polarizatio
 
 ### Terminal Voltage
 
-$$
-V_t = OCV(SOC) - I R_0 - V_1
-$$
+Vt = OCV(SOC) - I R_0 - V_1
 
 where:
 
