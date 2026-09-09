@@ -42,13 +42,12 @@ where:
 
 ### RC Branch Dynamics
 
-$$
+
 \frac{dV_1}{dt}
 =
 -\frac{1}{R_1C_1}V_1
 +
 \frac{I}{C_1}
-$$
 
 The RC branch represents the battery's dynamic polarization behavior.
 
